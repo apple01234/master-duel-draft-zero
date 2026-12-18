@@ -2,7 +2,10 @@ node_modules
 dist
 .wrangler
 .baze
+.baze-files/
+.vercel/
 .dev.vars
+.dev.vars.*
 .env
 .env.*
 !.env.example

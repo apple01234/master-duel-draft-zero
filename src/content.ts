@@ -4,7 +4,8 @@ import { defineSettings } from "./lib/settings";
 import { defineStatuses } from "./lib/status";
 
 export const content = {
-  title: "BAZE 템플릿",
+  title: "마스터 듀얼 드래프트 제로",
+  description: "8팀 32명이 펼치는 마스터 듀얼 팀 대회. 대회 일정, 대진표, 참가자, 규정과 스트리머 도구를 확인하세요.",
   owner: {
     title: "가게 관리",
     members: ["정은재", "한도윤"],

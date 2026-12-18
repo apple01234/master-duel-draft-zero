@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("/fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-display: swap;
+}
+@font-face {
+  font-family: Saira;
+  src: url("/fonts/SairaLatin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 /*
   BAZE base tokens (base-2026-11-09). Every token is a CSS custom property declared once in
   `@theme static`, so Tailwind utilities (font-display, text-step-3, bg-ground, text-ink,
@@ -23,7 +36,7 @@
 @theme static {
   /* --- families ------------------------------------------------------------------ */
   --font-body: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
-  --font-display: var(--font-body);
+  --font-display: Saira, var(--font-body);
   --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-sans: var(--font-body);
 
@@ -104,7 +117,7 @@
   --duration-reveal: 0.8s;
 }
 
-:root { color-scheme: light; }
+:root { color-scheme: dark; --color-ground: #080912; --color-ink: #f6f6ff; --color-field: #111323; --color-line: #32354c; --color-ring: #bfa1ff; --color-ink-3: #989bb5; }
 
 /* Dark ground: set on <body> for a dark page, on a <section> for a hard cut. */
 [data-ground="dark"] {
@@ -281,7 +294,7 @@ a, button, [role="button"], summary { transition: color 0.18s, background-color 
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     animation-timeline: auto !important;
-    transition-duration: 0.01ms !important;
+    transition-duration: 0s !important;
     transition-delay: 0ms !important;
     scroll-behavior: auto !important;
   }
